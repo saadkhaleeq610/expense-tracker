@@ -1,0 +1,10 @@
+backend/.env
+backend/expenses.db
+backend/anomaly_models/
+backend/saved_model/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/

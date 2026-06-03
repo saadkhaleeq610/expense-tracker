@@ -1,0 +1,9 @@
+backend/.env
+backend/expenses.db
+backend/anomaly_models/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.git/
+.gitignore

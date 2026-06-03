@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+transformers
+scikit-learn
+numpy
+python-dotenv
+sse-starlette
+langgraph
+langchain
+langchain-groq
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+twilio
+duckduckgo-search
